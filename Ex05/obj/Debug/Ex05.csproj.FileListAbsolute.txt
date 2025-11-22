@@ -1,0 +1,11 @@
+C:\Users\dekel\OneDrive\Desktop\Computer Science\Third year\Semester A\גיא רונן-תכנות מונחה עצמים בסביבת דוט-נט ושפת C#\CSharpCheckers2\Ex05\bin\Debug\Ex05.exe.config
+C:\Users\dekel\OneDrive\Desktop\Computer Science\Third year\Semester A\גיא רונן-תכנות מונחה עצמים בסביבת דוט-נט ושפת C#\CSharpCheckers2\Ex05\bin\Debug\Ex05.exe
+C:\Users\dekel\OneDrive\Desktop\Computer Science\Third year\Semester A\גיא רונן-תכנות מונחה עצמים בסביבת דוט-נט ושפת C#\CSharpCheckers2\Ex05\bin\Debug\Ex05.pdb
+C:\Users\dekel\OneDrive\Desktop\Computer Science\Third year\Semester A\גיא רונן-תכנות מונחה עצמים בסביבת דוט-נט ושפת C#\CSharpCheckers2\Ex05\obj\Debug\Ex05.csproj.AssemblyReference.cache
+C:\Users\dekel\OneDrive\Desktop\Computer Science\Third year\Semester A\גיא רונן-תכנות מונחה עצמים בסביבת דוט-נט ושפת C#\CSharpCheckers2\Ex05\obj\Debug\Ex05.Properties.Resources.resources
+C:\Users\dekel\OneDrive\Desktop\Computer Science\Third year\Semester A\גיא רונן-תכנות מונחה עצמים בסביבת דוט-נט ושפת C#\CSharpCheckers2\Ex05\obj\Debug\Ex05.WindowsUI.FormGame.resources
+C:\Users\dekel\OneDrive\Desktop\Computer Science\Third year\Semester A\גיא רונן-תכנות מונחה עצמים בסביבת דוט-נט ושפת C#\CSharpCheckers2\Ex05\obj\Debug\Ex05.WindowsUI.FormGameSettings.resources
+C:\Users\dekel\OneDrive\Desktop\Computer Science\Third year\Semester A\גיא רונן-תכנות מונחה עצמים בסביבת דוט-נט ושפת C#\CSharpCheckers2\Ex05\obj\Debug\Ex05.csproj.GenerateResource.cache
+C:\Users\dekel\OneDrive\Desktop\Computer Science\Third year\Semester A\גיא רונן-תכנות מונחה עצמים בסביבת דוט-נט ושפת C#\CSharpCheckers2\Ex05\obj\Debug\Ex05.csproj.CoreCompileInputs.cache
+C:\Users\dekel\OneDrive\Desktop\Computer Science\Third year\Semester A\גיא רונן-תכנות מונחה עצמים בסביבת דוט-נט ושפת C#\CSharpCheckers2\Ex05\obj\Debug\Ex05.exe
+C:\Users\dekel\OneDrive\Desktop\Computer Science\Third year\Semester A\גיא רונן-תכנות מונחה עצמים בסביבת דוט-נט ושפת C#\CSharpCheckers2\Ex05\obj\Debug\Ex05.pdb
